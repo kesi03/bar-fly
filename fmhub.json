@@ -1,0 +1,11 @@
+{
+  "what": "A lounge electric piano for VIBE FM: 24 real Nuked OPL3 voices, 20 classic Rhodes, Wurlitzer and organ recipes, a deep electric-piano FX rack, a bossa demo and eight bossa grooves on the pads.",
+  "author": "Kester Simm",
+  "kinds": [
+    "synth"
+  ],
+  "cheat": "https://github.com/kesi03/bar-fly/blob/main/bar-fly.cheat.html",
+  "image": "docs/card.png",
+  "color": "#FF9F1C",
+  "sounds": "none - all synthesised with the Nuked OPL3 YMF262 core; OPL3 register/bank recipes are data, not audio samples"
+}
